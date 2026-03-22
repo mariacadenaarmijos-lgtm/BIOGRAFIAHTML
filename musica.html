@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Música</title>
+  <style>
+    body {
+      font-family: Microsoft YaHei Light, sans-serif;
+      background-color: #d4d2ff;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav {
+      background: #ce8181;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: black;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    .container {
+      width: 80%;
+      margin: 20px auto;
+      background: rgb(236, 236, 236);
+      padding: 20px;
+      text-align: center;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .videos {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .videos iframe {
+      width: 400px;
+      height: 225px;
+      border-radius: 8px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Biografía</a>
+    <a href="presentacion.html">Presentación</a>
+    <a href="musica.html">Mi Música</a>
+  </nav>
+
+  <div class="container">
+    <h1>Mis Videos Musicales Favoritos</h1>
+    <div class="videos">
+      <iframe src="https://www.youtube.com/embed/kJQP7kiw5Fk" title="Despacito"></iframe>
+      <iframe src="https://www.youtube.com/embed/3JZ_D3ELwOQ" title="Shape of You"></iframe>
+      <iframe src="https://www.youtube.com/embed/fRh_vgS2dFE" title="Sorry"></iframe>
+      <iframe src="https://www.youtube.com/embed/09R8_2nJtjg" title="Sugar"></iframe>
+    </div>
+  </div>
+</body>
+</html>
